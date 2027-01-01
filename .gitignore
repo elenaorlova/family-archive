@@ -1,0 +1,12 @@
+# Keep personal materials out of the repository by default.
+/*
+!/.gitignore
+!/README.md
+!/С чего начать.html
+!/family-archive.zip
+!/family-archive/
+/family-archive/*
+!/family-archive/SKILL.md
+!/family-archive/agents/
+/family-archive/agents/*
+!/family-archive/agents/openai.yaml
